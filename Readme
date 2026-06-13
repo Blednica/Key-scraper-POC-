@@ -1,0 +1,51 @@
+Key-scraper-POC
+
+⚠️ RESEARCH PROJECT
+
+This repository documents the analysis of keylogging techniques commonly observed in malware and post-compromise activity.
+
+The project was developed in a controlled laboratory environment to better understand:
+
+* Keyboard monitoring behavior
+* Persistence mechanisms
+* Detection opportunities
+* Host-based telemetry
+* DFIR artifacts
+* Incident response workflows
+
+Research Objectives
+
+This project explores how keylogging software may:
+
+* Capture keyboard input
+* Maintain execution across reboots
+* Generate forensic artifacts
+* Interact with operating system startup mechanisms
+
+The primary focus is understanding attacker tradecraft from a defensive perspective and identifying opportunities for detection and response.
+
+Defensive Analysis
+
+Areas of investigation include:
+
+* Registry-based persistence
+* Startup execution methods
+* Process creation telemetry
+* File system artifacts
+* Email-based data transfer mechanisms
+* Host detection opportunities
+
+Skills Demonstrated
+
+* Python Development
+* Malware Analysis
+* DFIR Methodology
+* Windows Internals
+* Threat Research
+* Security Documentation
+
+Disclaimer
+
+This repository is provided solely for educational, research, and defensive security purposes.
+
+All testing was conducted in isolated lab environments. The repository is intended to support malware analysis, incident response training, and defensive security research.
